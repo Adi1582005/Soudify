@@ -13,7 +13,7 @@ app.use(
   cors({
     origin: [
       "http://localhost:5173",
-      "https://soudify-zeta.vercel.app/"
+      "https://soudify-zeta.vercel.app"
     ],
     credentials: true,
   })
