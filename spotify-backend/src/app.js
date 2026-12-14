@@ -10,6 +10,7 @@ const app = express();
 
 const allowedOrigins = [
   "http://localhost:5173",
+  "https://soudify-lfu9.vercel.app",
   "https://soudify-zeta.vercel.app"
 ];
 
