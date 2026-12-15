@@ -762,7 +762,7 @@ const myAlbums = albums.filter(isMyItem);
               <label>Select Songs for Album</label>
 
               <div className="song-list album-song-selector">
-                {musics.map((music) => {
+                {myMusics.map((music) => {
                   const musicId = getId(music);
 
                   if (!musicId) return null;
